@@ -1,0 +1,1 @@
+Pour information, Apple me facture 99€/an pour distribuer cette application, alors que je ne gagne pas d'argent avec !\n\nIl est possible que l'application disparaisse de l'App Store à terme, compte tenu du coût associé pour moi.
