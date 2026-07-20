@@ -19,7 +19,7 @@ Pour installer `eeqo` sur un iPhone ou iPad qui n'a pas encore AltStore :
    <img width="325" height="429" alt="image" src="https://github.com/user-attachments/assets/c024f9a1-a560-41be-8cc9-d215ebeaf222" />
 9. Accepter en cliquant sur **"Add Source"**.   
    <img width="325" height="432" alt="image" src="https://github.com/user-attachments/assets/fb1827c4-36bb-4705-aa07-f1487c27389b" />
-10. Appuyer sur **"Kodono"** pour accéder au store, puis cliquer sur **"Free"** en face de **eeqo** pour installer l'application.  
+10. Appuyer sur **"Kodono"** pour accéder au store, puis cliquer sur **"Free"** en face de `eeqo` pour installer l'application.  
    <img width="326" height="434" alt="image" src="https://github.com/user-attachments/assets/7e6c7658-f5b2-46f9-9735-34b7321dd211" />
    <img width="326" height="434" alt="image" src="https://github.com/user-attachments/assets/5d2522dc-890a-4caa-a657-9b34744964ab" />
 
