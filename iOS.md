@@ -21,3 +21,4 @@ Pour installer `eeqo` sur un iPhone ou iPad qui n'a pas encore AltStore :
 10. Confirmer l'installation.   
    <img width="326" height="436" alt="image" src="https://github.com/user-attachments/assets/d55d4131-0602-46c4-bafe-56d9fbb232e8" />
    <img width="326" height="436" alt="image" src="https://github.com/user-attachments/assets/5e810fc2-f769-4a6a-a1b8-fb797a7a4b18" />  
+11. L'application est maintenant installée.   
