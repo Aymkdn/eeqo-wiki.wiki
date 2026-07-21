@@ -1,6 +1,6 @@
 Pour information, **Apple me facture 99€/an pour distribuer cette application**, alors que je ne gagne pas d'argent avec ! Il est donc possible que, compte tenu du coût associé pour moi, je décide à un moment de ne plus offrir cette application pour iOS.
 
-De plus, **Apple a refusé mon application** sur son App Store officiel car j'utilise les API de Free sans autorisation officielle de leur part… J'ai donc dû **passer par un store alternatif** (qui sont disponibles en Europe depuis 2024) qui se nomme [AltStore](https://altstore.io/) pour distribuer `eeqo`.
+De plus, **Apple a refusé mon application** sur son App Store officiel car j'utilise les API de Free sans autorisation de leur part… J'ai donc dû **passer par un store alternatif** (qui sont disponibles en Europe depuis 2024) qui se nomme [AltStore](https://altstore.io/) pour distribuer `eeqo`.
 
 Pour installer `eeqo` sur un iPhone ou iPad qui n'a pas encore AltStore : 
 1. Aller sur [https://altstore.io/download](https://altstore.io/download).  
