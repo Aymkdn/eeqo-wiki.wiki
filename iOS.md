@@ -15,8 +15,9 @@ Pour installer `eeqo` sur un iPhone ou iPad qui n'a pas encore AltStore :
 7. Cliquer sur **"Add Source"** puis sur **"Ouvrir"**.   
    <img width="325" height="340" alt="image" src="https://github.com/user-attachments/assets/834c77d7-2572-4423-b1cf-6a4f5be5b9d6" />
 8. Cliquer sur **"Free"** en face de `eeqo` pour installer l'application.  
-   <img width="326" height="434" alt="image" src="https://github.com/user-attachments/assets/7e6c7658-f5b2-46f9-9735-34b7321dd211" />
-   <img width="326" height="434" alt="image" src="https://github.com/user-attachments/assets/5d2522dc-890a-4caa-a657-9b34744964ab" />   
-9. Confirmer l'installation.   
-   <img width="325" height="432" alt="image" src="https://github.com/user-attachments/assets/9acdf2ee-887a-4141-8e21-a3e866521763" />  
+   <img width="326" height="434" alt="image" src="https://github.com/user-attachments/assets/5d2522dc-890a-4caa-a657-9b34744964ab" />
+9. Cliquer sur **"Add Source"**.  
+   <img width="325" height="435" alt="image" src="https://github.com/user-attachments/assets/3c4bcb4d-50e5-444d-875c-a18aa0a559ab" />
+10. Confirmer l'installation.   
+   <img width="326" height="436" alt="image" src="https://github.com/user-attachments/assets/d55d4131-0602-46c4-bafe-56d9fbb232e8" />
    <img width="326" height="436" alt="image" src="https://github.com/user-attachments/assets/5e810fc2-f769-4a6a-a1b8-fb797a7a4b18" />  
