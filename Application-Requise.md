@@ -1,0 +1,1 @@
+Afin d'utiliser le lien de renouvellement d'un enregistrement, il est nécessaire d'ouvrir ce lien depuis un système où l'application est installée.
