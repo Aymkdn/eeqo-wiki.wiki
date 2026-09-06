@@ -1,7 +1,7 @@
 Afin d'utiliser le **lien de renouvellement d'un enregistrement**, il est nécessaire d'ouvrir ce lien depuis un système où **l'application est installée**. Pour [Android](https://play.google.com/store/apps/details?id=info.kodono.eeqo) et [iOS](https://eeqo.kodono.info/wiki.php?page=iOS), cela devrait directement ouvrir l'application avec les champs pré-remplis.
 
 Si vous utilisez [l'application Windows](https://eeqo.kodono.info/windows/eeqo.exe), cela demande un peu plus de bidouilles : 
-  1. Télécharger le fichier [eeqo.reg](https://eeqo.kodono.info/windows/eeqo.reg), ou bien créer manuellement ce fichier `eeqo.reg` sur son ordinateur avec le contenu suivant :  
+  1. Télécharger le fichier [eeqo.reg](https://eeqo.kodono.info/windows/eeqo.reg), ou bien créer manuellement ce fichier `eeqo.reg` sur son ordinateur avec le contenu suivant&nbsp;:  
      ```reg
      Windows Registry Editor Version 5.00
      
